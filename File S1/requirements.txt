@@ -1,0 +1,7 @@
+numpy
+scipy
+rasterio
+pyproj
+matplotlib
+Pillow
+shapely>=2.0

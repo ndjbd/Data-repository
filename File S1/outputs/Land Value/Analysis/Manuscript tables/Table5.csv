@@ -1,0 +1,13 @@
+﻿Model or exposure,Slope (t/ha),95% interval (t/ha),Within R²
+Joint exposure,−0.080,−0.116 to −0.043,0.32403
+State trends,−0.077,−0.117 to −0.037,0.32618
+Area weights,−0.086,−0.127 to −0.045,0.35989
+May–October,−0.082,−0.124 to −0.039,0.33047
+April–September,−0.076,−0.119 to −0.033,0.24417
+25th and 75th percentiles,−0.077,−0.110 to −0.044,0.31994
+15th and 85th percentiles,−0.085,−0.128 to −0.042,0.30602
+Dry alone,−0.082,−0.114 to −0.051,0.37565
+Hot alone,−0.059,−0.095 to −0.022,0.17779
+"Dry, controlling for heat",−0.075,−0.109 to −0.041,0.38142
+"Joint, controlling for dryness",−0.008,−0.065 to 0.050,0.37615
+"Joint, both controls",0.007,−0.060 to 0.075,0.38176

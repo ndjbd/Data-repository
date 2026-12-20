@@ -1,0 +1,9 @@
+﻿Comparison,Coverage (%),Earlier (%),Other (%),Gap (pp),95% interval (pp)
+SA2,84.57,22.34,21.89,0.45,−0.42 to 1.32
+SA2 and sector,84.55,22.34,21.98,0.35,−0.54 to 1.27
+SA2 and use,84.38,22.33,21.95,0.38,−0.48 to 1.27
+Within 50 km,83.33,22.43,22.12,0.31,−0.39 to 1.01
+Within 25 km,77.90,22.70,22.54,0.15,−0.44 to 0.65
+Exclude urban cells,72.45,22.50,22.12,0.38,−0.61 to 1.40
+Vegetation overlap,30.61,22.54,22.22,0.32,−0.85 to 1.54
+"SA2, asset weights",95.88,21.46,21.48,−0.02,−0.94 to 1.09
